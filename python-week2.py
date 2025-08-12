@@ -34,3 +34,4 @@ print("-" * 30)
 # Step 7: Find and print the index of the value 30
 index_of_30 = my_list.index(30)
 print(f"The index of the value 30 is: {index_of_30}")
+print("finished!")
